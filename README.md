@@ -31,7 +31,7 @@ The project demonstrates proficiency in SQL concepts such as **JOINs, Aggregate 
 
 The dataset consists of the following tables:
 
-| Table Name | Description |
+| Column Name | Description |
 |------------|-------------|
 | orders | Stores order information |
 | order_details | Contains details of each ordered pizza |
